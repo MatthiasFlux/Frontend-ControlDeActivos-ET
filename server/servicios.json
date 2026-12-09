@@ -1,0 +1,122 @@
+[
+  {
+    "nombre": "auth-service",
+    "tecnologia": "spring-boot",
+    "carpeta": "backend/auth-service",
+    "interno": "auth",
+    "mascara": "acceso",
+    "puerto": 8081
+  },
+  {
+    "nombre": "recursos-service",
+    "tecnologia": "spring-boot",
+    "carpeta": "backend/recursos-service",
+    "interno": "recursos",
+    "mascara": "inventario",
+    "puerto": 8082
+  },
+  {
+    "nombre": "mantenimiento-service",
+    "tecnologia": "spring-boot",
+    "carpeta": "backend/mantenimiento-service",
+    "interno": "solicitudes",
+    "mascara": "incidencias",
+    "puerto": 8083
+  },
+  {
+    "nombre": "usuarios-service",
+    "tecnologia": "spring-boot",
+    "carpeta": "backend/usuarios-service",
+    "interno": "usuarios",
+    "mascara": "directorio",
+    "puerto": 8084
+  },
+  {
+    "nombre": "ubicaciones-service",
+    "tecnologia": "spring-boot",
+    "carpeta": "backend/ubicaciones-service",
+    "interno": "ubicaciones",
+    "mascara": "espacios",
+    "puerto": 8085
+  },
+  {
+    "nombre": "tecnicos-service",
+    "tecnologia": "spring-boot",
+    "carpeta": "backend/tecnicos-service",
+    "interno": "tecnicos",
+    "mascara": "cuadrilla",
+    "puerto": 8086
+  },
+  {
+    "nombre": "ordenes-service",
+    "tecnologia": "spring-boot",
+    "carpeta": "backend/ordenes-service",
+    "interno": "ordenes",
+    "mascara": "trabajos",
+    "puerto": 8087
+  },
+  {
+    "nombre": "preventivos-service",
+    "tecnologia": "spring-boot",
+    "carpeta": "backend/preventivos-service",
+    "interno": "planes",
+    "mascara": "rutinas",
+    "puerto": 8088
+  },
+  {
+    "nombre": "agenda-service",
+    "tecnologia": "spring-boot",
+    "carpeta": "backend/agenda-service",
+    "interno": "reservas",
+    "mascara": "calendario",
+    "puerto": 8089
+  },
+  {
+    "nombre": "repuestos-service",
+    "tecnologia": "spring-boot",
+    "carpeta": "backend/repuestos-service",
+    "interno": "repuestos",
+    "mascara": "insumos",
+    "puerto": 8090
+  },
+  {
+    "nombre": "movimientos-service",
+    "tecnologia": "spring-boot",
+    "carpeta": "backend/movimientos-service",
+    "interno": "movimientos",
+    "mascara": "bodega",
+    "puerto": 8091
+  },
+  {
+    "nombre": "inspecciones-service",
+    "tecnologia": "spring-boot",
+    "carpeta": "backend/inspecciones-service",
+    "interno": "inspecciones",
+    "mascara": "revisiones",
+    "puerto": 8092
+  },
+  {
+    "nombre": "notificaciones-service",
+    "tecnologia": "spring-boot",
+    "carpeta": "backend/notificaciones-service",
+    "interno": "notificaciones",
+    "mascara": "avisos",
+    "puerto": 8093
+  },
+  {
+    "nombre": "auditoria-service",
+    "tecnologia": "spring-boot",
+    "carpeta": "backend/auditoria-service",
+    "interno": "eventos",
+    "mascara": "bitacora",
+    "puerto": 8094
+  },
+  {
+    "nombre": "reportes-service",
+    "tecnologia": "spring-boot",
+    "carpeta": "backend/reportes-service",
+    "interno": "reportes",
+    "mascara": "indicadores",
+    "puerto": 8095
+  }
+]

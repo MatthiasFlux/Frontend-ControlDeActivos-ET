@@ -1,0 +1,295 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Code coverage report for src/pages/Modulo.jsx</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../../prettify.css" />
+    <link rel="stylesheet" href="../../base.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="../../favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style type='text/css'>
+        .coverage-summary .sorter {
+            background-image: url(../../sort-arrow-sprite.png);
+        }
+    </style>
+</head>
+    
+<body>
+<div class='wrapper'>
+    <div class='pad1'>
+        <h1><a href="../../index.html">All files</a> / <a href="index.html">src/pages</a> Modulo.jsx</h1>
+        <div class='clearfix'>
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">79.68% </span>
+                <span class="quiet">Statements</span>
+                <span class='fraction'>51/64</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">63.52% </span>
+                <span class="quiet">Branches</span>
+                <span class='fraction'>54/85</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">69.56% </span>
+                <span class="quiet">Functions</span>
+                <span class='fraction'>16/23</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">86.36% </span>
+                <span class="quiet">Lines</span>
+                <span class='fraction'>38/44</span>
+            </div>
+        
+            
+        </div>
+        <p class="quiet">
+            Press <em>n</em> or <em>j</em> to go to the next uncovered block, <em>b</em>, <em>p</em> or <em>k</em> for the previous block.
+        </p>
+        <template id="filterTemplate">
+            <div class="quiet">
+                Filter:
+                <input type="search" id="fileSearch">
+            </div>
+        </template>
+    </div>
+    <div class='status-line medium'></div>
+    <pre><table class="coverage">
+<tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
+<a name='L2'></a><a href='#L2'>2</a>
+<a name='L3'></a><a href='#L3'>3</a>
+<a name='L4'></a><a href='#L4'>4</a>
+<a name='L5'></a><a href='#L5'>5</a>
+<a name='L6'></a><a href='#L6'>6</a>
+<a name='L7'></a><a href='#L7'>7</a>
+<a name='L8'></a><a href='#L8'>8</a>
+<a name='L9'></a><a href='#L9'>9</a>
+<a name='L10'></a><a href='#L10'>10</a>
+<a name='L11'></a><a href='#L11'>11</a>
+<a name='L12'></a><a href='#L12'>12</a>
+<a name='L13'></a><a href='#L13'>13</a>
+<a name='L14'></a><a href='#L14'>14</a>
+<a name='L15'></a><a href='#L15'>15</a>
+<a name='L16'></a><a href='#L16'>16</a>
+<a name='L17'></a><a href='#L17'>17</a>
+<a name='L18'></a><a href='#L18'>18</a>
+<a name='L19'></a><a href='#L19'>19</a>
+<a name='L20'></a><a href='#L20'>20</a>
+<a name='L21'></a><a href='#L21'>21</a>
+<a name='L22'></a><a href='#L22'>22</a>
+<a name='L23'></a><a href='#L23'>23</a>
+<a name='L24'></a><a href='#L24'>24</a>
+<a name='L25'></a><a href='#L25'>25</a>
+<a name='L26'></a><a href='#L26'>26</a>
+<a name='L27'></a><a href='#L27'>27</a>
+<a name='L28'></a><a href='#L28'>28</a>
+<a name='L29'></a><a href='#L29'>29</a>
+<a name='L30'></a><a href='#L30'>30</a>
+<a name='L31'></a><a href='#L31'>31</a>
+<a name='L32'></a><a href='#L32'>32</a>
+<a name='L33'></a><a href='#L33'>33</a>
+<a name='L34'></a><a href='#L34'>34</a>
+<a name='L35'></a><a href='#L35'>35</a>
+<a name='L36'></a><a href='#L36'>36</a>
+<a name='L37'></a><a href='#L37'>37</a>
+<a name='L38'></a><a href='#L38'>38</a>
+<a name='L39'></a><a href='#L39'>39</a>
+<a name='L40'></a><a href='#L40'>40</a>
+<a name='L41'></a><a href='#L41'>41</a>
+<a name='L42'></a><a href='#L42'>42</a>
+<a name='L43'></a><a href='#L43'>43</a>
+<a name='L44'></a><a href='#L44'>44</a>
+<a name='L45'></a><a href='#L45'>45</a>
+<a name='L46'></a><a href='#L46'>46</a>
+<a name='L47'></a><a href='#L47'>47</a>
+<a name='L48'></a><a href='#L48'>48</a>
+<a name='L49'></a><a href='#L49'>49</a>
+<a name='L50'></a><a href='#L50'>50</a>
+<a name='L51'></a><a href='#L51'>51</a>
+<a name='L52'></a><a href='#L52'>52</a>
+<a name='L53'></a><a href='#L53'>53</a>
+<a name='L54'></a><a href='#L54'>54</a>
+<a name='L55'></a><a href='#L55'>55</a>
+<a name='L56'></a><a href='#L56'>56</a>
+<a name='L57'></a><a href='#L57'>57</a>
+<a name='L58'></a><a href='#L58'>58</a>
+<a name='L59'></a><a href='#L59'>59</a>
+<a name='L60'></a><a href='#L60'>60</a>
+<a name='L61'></a><a href='#L61'>61</a>
+<a name='L62'></a><a href='#L62'>62</a>
+<a name='L63'></a><a href='#L63'>63</a>
+<a name='L64'></a><a href='#L64'>64</a>
+<a name='L65'></a><a href='#L65'>65</a>
+<a name='L66'></a><a href='#L66'>66</a>
+<a name='L67'></a><a href='#L67'>67</a>
+<a name='L68'></a><a href='#L68'>68</a>
+<a name='L69'></a><a href='#L69'>69</a>
+<a name='L70'></a><a href='#L70'>70</a>
+<a name='L71'></a><a href='#L71'>71</a></td><td class="line-coverage quiet"><span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">55x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">13x</span>
+<span class="cline-any cline-yes">13x</span>
+<span class="cline-any cline-yes">13x</span>
+<span class="cline-any cline-yes">13x</span>
+<span class="cline-any cline-yes">13x</span>
+<span class="cline-any cline-yes">13x</span>
+<span class="cline-any cline-yes">13x</span>
+<span class="cline-any cline-yes">13x</span>
+<span class="cline-any cline-yes">13x</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">15x</span>
+<span class="cline-any cline-yes">13x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">40x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">15x</span>
+<span class="cline-any cline-yes">15x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span></td><td class="text"><pre class="prettyprint lang-js">import {comprobarAgenda, comprobarMovimiento} from '../services/validacionesOperacion.mjs';
+import { useEffect, useState } from 'react';
+import { catalogo, validar } from '../services/catalogo.mjs';
+import { pedir } from '../services/gateway';
+&nbsp;
+const etiquetas = {activoId:'ID del activo', tecnicoId:'ID del técnico',incidenciaId:'Folio de incidencia',repuestoId:'ID del repuesto',ordenId:'ID de la orden',movimientoOrigenId:'ID del consumo original',frecuenciaDias:'Frecuencia (días)',proximaFecha:'Próxima fecha',observacion:'Observaciones',password:'Contraseña',email:'Correo',fecha:'Fecha',leido:'Leído'};
+const etiqueta = campo =&gt; etiquetas[campo] || campo[0].toUpperCase()+campo.slice(1);
+export default function Modulo({ alias, token, tecnico=false }) {
+  const {titulo, campos, modo}=catalogo[alias];
+  const [filas,setFilas]=useState([]);
+  const [edicion,editar]=useState(null);
+  const [error,setError]=useState('');
+  const [mensaje,avisar]=useState('');
+  const [ocupado,bloquear]=useState(false);
+  const [cargando,cargar]=useState(true);
+  const [revision,refrescar]=useState(0);
+  const [filtros,filtrar]=useState('');
+  useEffect(()=&gt;{
+    const ctrl=new AbortController();
+    pedir('/'+alias+filtros,{token,signal:ctrl.signal}).then(setFilas)
+      .<span class="fstat-no" title="function not covered" >catch(e</span>=&gt;{<span class="cstat-no" title="statement not covered" >if(!ctrl.signal.aborted)<span class="cstat-no" title="statement not covered" >setError(e.message);}</span></span>)
+      .finally(()=&gt;{<span class="missing-if-branch" title="else path not taken" >E</span>if(!ctrl.signal.aborted)cargar(false);});
+    return ()=&gt;ctrl.abort();
+  },[alias,token,revision,filtros]);
+  async function ejecutar(ruta,method,body) {
+    bloquear(true);setError('');avisar('');
+    try{
+      await pedir('/'+alias+ruta,{token,method,body});
+      editar(null);avisar('Cambios guardados.');refrescar(v=&gt;v+1);
+      return true;
+    }catch(e){setError(e.message);return false;}
+    finally{bloquear(false);}
+  }
+  async function guardar(e){
+    e.preventDefault();
+    const form=e.currentTarget;
+    try {
+      const editables={...campos};
+      <span class="missing-if-branch" title="if path not taken" >I</span>if(edicion?.planId)<span class="cstat-no" title="statement not covered" >delete editables.incidenciaId;</span>
+      const datos=validar(editables,Object.fromEntries(new FormData(form)),!!edicion);
+      <span class="missing-if-branch" title="if path not taken" >I</span>if(alias==='calendario') <span class="cstat-no" title="statement not covered" >comprobarAgenda(datos,filas.<span class="fstat-no" title="function not covered" >filter(f</span>=&gt;<span class="cstat-no" title="statement not covered" >f.id!==edicion?.id)</span>);</span>
+      <span class="missing-if-branch" title="if path not taken" >I</span>if(alias==='bodega') <span class="cstat-no" title="statement not covered" >comprobarMovimiento(datos,filas);</span>
+      <span class="missing-if-branch" title="else path not taken" >E</span>if(await ejecutar(edicion?<span class="branch-0 cbranch-no" title="branch not covered" >'/'+edicion.id:'</span>',edicion?<span class="branch-0 cbranch-no" title="branch not covered" >'PUT':'</span>POST',datos)) form.reset();
+    }catch(e){<span class="cstat-no" title="statement not covered" >setError(e.message);}</span>
+  }
+  const columnas=[...new Set(filas.flatMap(Object.keys))].filter(k=&gt;!['password','eventoId'].includes(k));
+  return &lt;section className="container-fluid py-4"&gt;&lt;h1 className="h3"&gt;{titulo}&lt;/h1&gt;
+    {alias==='indicadores' &amp;&amp; <span class="branch-1 cbranch-no" title="branch not covered" >&lt;form className="d-flex gap-2 align-items-end my-3" <span class="fstat-no" title="function not covered" >onSubmit={e</span>=&gt;{<span class="cstat-no" title="statement not covered" >e.preventDefault();<span class="cstat-no" title="statement not covered" >f</span>iltrar('?'+new URLSearchParams(new FormData(e.currentTarget)));}</span>}&gt;</span>
+      &lt;label&gt;Desde&lt;input className="form-control" type="date" name="desde"/&gt;&lt;/label&gt;
+      &lt;label&gt;Hasta&lt;input className="form-control" type="date" name="hasta"/&gt;&lt;/label&gt;&lt;button className="btn btn-primary"&gt;Consultar&lt;/button&gt;&lt;/form&gt;}
+    {error &amp;&amp; &lt;p role="alert" className="alert alert-danger"&gt;{error}&lt;/p&gt;}
+    {mensaje &amp;&amp; &lt;p role="status" className="alert alert-success"&gt;{mensaje}&lt;/p&gt;}
+    {(!modo || <span class="branch-1 cbranch-no" title="branch not covered" >modo==='append') &amp;&amp; (!</span>tecnico || edicion) &amp;&amp; &lt;form key={edicion?.id??'alta'} onSubmit={guardar} className="card p-3 my-3"&gt;
+      &lt;h2 className="h5"&gt;{edicion?<span class="branch-0 cbranch-no" title="branch not covered" >'Editar registro #'+edicion.id:'</span>Nuevo registro'}&lt;/h2&gt;&lt;div className="row g-3"&gt;
+      {Object.entries(campos).filter(([k])=&gt;!(edicion?.planId &amp;&amp; <span class="branch-1 cbranch-no" title="branch not covered" >k==='incidenciaId'))</span>.map(([k,t])=&gt;&lt;label className="col-md-4" key={k}&gt;{etiqueta(k)}
+        {Array.isArray(t)?&lt;select className="form-select" name={k} defaultValue={edicion?.[k]??t[0]}&gt;{t.map(v=&gt;&lt;option key={v}&gt;{v}&lt;/option&gt;)}&lt;/select&gt;:
+          &lt;input className="form-control" name={k} defaultValue={edicion?.[k]??''} readOnly={tecnico &amp;&amp; <span class="branch-1 cbranch-no" title="branch not covered" >k!=='observacion'}</span>
+            type={['optionalId','nonnegative'].includes(t)?<span class="branch-0 cbranch-no" title="branch not covered" >'number':t</span>==='optional'?<span class="branch-0 cbranch-no" title="branch not covered" >'text':t</span>}
+            min={t==='nonnegative'?<span class="branch-0 cbranch-no" title="branch not covered" >0:1</span>} required={!['optional','optionalId'].includes(t) &amp;&amp; !(edicion&amp;&amp;<span class="branch-1 cbranch-no" title="branch not covered" >t==='password')} /&gt;</span>}
+      &lt;/label&gt;)}&lt;/div&gt;&lt;div className="mt-3"&gt;
+      &lt;button className="btn btn-primary" disabled={ocupado}&gt;{edicion?<span class="branch-0 cbranch-no" title="branch not covered" >'Guardar cambios':'</span>Registrar'}&lt;/button&gt;
+      {edicion&amp;&amp;<span class="branch-1 cbranch-no" title="branch not covered" >&lt;button type="button" className="btn btn-link" <span class="fstat-no" title="function not covered" >onClick={()=&gt;<span class="cstat-no" title="statement not covered" >e</span>ditar(null)}&gt;C</span>ancelar edición&lt;/button&gt;}&lt;/div&gt;&lt;/form&gt;</span>}
+    {cargando?&lt;p role="status"&gt;Cargando…&lt;/p&gt;:!filas.length?&lt;p&gt;Sin registros.&lt;/p&gt;:&lt;div className="table-responsive"&gt;&lt;table className="table table-striped align-middle"&gt;&lt;thead&gt;&lt;tr&gt;
+      {columnas.map(k=&gt;&lt;th key={k}&gt;{etiqueta(k)}&lt;/th&gt;)}{(!modo||<span class="branch-1 cbranch-no" title="branch not covered" >modo==='bandeja')&amp;&amp;&lt;</span>th&gt;Acciones&lt;/th&gt;}&lt;/tr&gt;&lt;/thead&gt;
+      &lt;tbody&gt;{filas.map((r,i)=&gt;&lt;tr key={r.id??<span class="branch-1 cbranch-no" title="branch not covered" >i}&gt;{c</span>olumnas.map(k=&gt;&lt;td key={k}&gt;{typeof r[k]==='boolean'?(<span class="branch-0 cbranch-no" title="branch not covered" >r[k]?'Sí':'No'):S</span>tring(r[k]??<span class="branch-1 cbranch-no" title="branch not covered" >'')</span>}&lt;/td&gt;)}
+        {!modo&amp;&amp;&lt;td&gt;{alias==='rutinas' &amp;&amp; &lt;button className="btn btn-outline-primary" disabled={ocupado} onClick={()=&gt;ejecutar('/'+r.id+'/programar','POST',{fecha:r.proximaFecha})}&gt;Programar próxima OT&lt;/button&gt;}&lt;button className="btn btn-link" disabled={ocupado} <span class="fstat-no" title="function not covered" >onClick={()=&gt;<span class="cstat-no" title="statement not covered" >e</span>ditar(r)}&gt;E</span>ditar&lt;/button&gt;
+        {!tecnico&amp;&amp;&lt;button className="btn btn-link text-danger" disabled={ocupado} <span class="fstat-no" title="function not covered" >onClick={()=&gt;<span class="cstat-no" title="statement not covered" >w</span>indow.confirm('¿Eliminar el registro #'+r.id+'?')&amp;&amp;ejecutar('/'+r.id,'DELETE')}&gt;E</span>liminar&lt;/button&gt;}&lt;/td&gt;}
+        {modo==='bandeja'&amp;&amp;<span class="branch-1 cbranch-no" title="branch not covered" >&lt;td&gt;{!r.leido &amp;&amp; &lt;button className="btn btn-link" <span class="fstat-no" title="function not covered" >onClick={()=&gt;<span class="cstat-no" title="statement not covered" >e</span>jecutar('/'+r.id,'PUT',{leido:true})}&gt;M</span>arcar leído&lt;/button&gt;}&lt;/td&gt;}&lt;/tr&gt;</span>)}&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;}
+  &lt;/section&gt;;
+}
+&nbsp;</pre></td></tr></table></pre>
+
+                <div class='push'></div><!-- for sticky footer -->
+            </div><!-- /wrapper -->
+            <div class='footer quiet pad2 space-top1 center small'>
+                Code coverage generated by
+                <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
+                at 2026-12-08T22:47:41.834Z
+            </div>
+        <script src="../../prettify.js"></script>
+        <script>
+            window.onload = function () {
+                prettyPrint();
+            };
+        </script>
+        <script src="../../sorter.js"></script>
+        <script src="../../block-navigation.js"></script>
+    </body>
+</html>
+    
